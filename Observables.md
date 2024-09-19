@@ -9,6 +9,12 @@ Welcome to the Angular_Advance_Topics wiki!
  => after subscribing the we will get the data.
 
  => observable are update the data  to subscriber when ever is there any update on the data.
+
+ => with observables we have some built in functions like map, debounceTime, mergemap etc.
+
+ => after using that we need to unsubscribe the observable it will make the component don't call the observable when the component is unmount stage.
+
+ =>Observables emits multiple values it is different than promise.
  
 cons:
 1.aware of change detection.

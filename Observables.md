@@ -16,8 +16,6 @@ Welcome to the Angular_Advance_Topics wiki!
 
  =>Observables emits multiple values it is different than promise.
  
-cons:
-1.aware of change detection.
-2.don't mutate the data directly if we do it will update the data for the referenced objects also through interface.
+
 
 
